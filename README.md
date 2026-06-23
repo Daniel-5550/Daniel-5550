@@ -16,7 +16,7 @@ Trabalho com a criação e estilização de conteúdos dinâmicos para o **YouTu
 ### ✨ Principais Competências:
 * **Controle de Áudio e Vídeo:** Sincronização, equalização, tratamento de ruído e mixagem básica.
 * **Cortes e Ritmo:** Edição linear e não-linear focada na retenção do público (Dynamic Cutting).
-* **Efeitos Visuais:** Transições fluidas, correção/calibração de cor (Color Grading) e inserção de letterings.
+* **Efeitos Visuais:** Transições fluidas, aplicações de filtros e correção de cores.
 * **Integração com Inteligência Artificial:** Uso de ferramentas automatizadas para legendagem, geração de assets e otimização de workflow.
 
 ---
@@ -32,13 +32,10 @@ Atualmente, dedico-me ao desenvolvimento de soluções tecnológicas e engenhari
 
 * **Curso:** Engenharia de Software
 * **Instituição:** CEUB (Centro Universitário de Brasília)
-* **Foco:** Engenharia de Requisitos, Modelagem de Sistemas, Arquitetura de Redes e Desenvolvimento Ágil.
 
 ---
 
 ### 🛠️ Tecnologias e Ferramentas
-* **Edição/Design:** DaVinci Resolve, Photoshop, Ferramentas de IA Generativa.
-* **Engenharia:** Git, GitHub, Modelagem UML, Python.
+* **Edição/Design:** DaVinci Resolve, Ferramentas de IA Generativa.
+* **Engenharia** ainda em processo
 
----
-Se quiser trocar uma ideia sobre edição de vídeo ou desenvolvimento de software, sinta-se à vontade para entrar em contato!
